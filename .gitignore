@@ -1,0 +1,16 @@
+# Ignore Python compiled files (the __pycache__ stuff)
+__pycache__/
+*.py[cod]
+
+# Ignore sensitive environment variables
+.env
+
+# Ignore heavy model checkpoints and results
+results/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Ignore large datasets (optional, but recommended)
+dataset.csv

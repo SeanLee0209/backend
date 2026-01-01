@@ -1,0 +1,18 @@
+# Ignore the virtual environment (This is the heavy folder!)
+venv/
+.env
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.vscode/
+results/
+
+
+
+
+
+
+
+# We DO want to upload my_emotion_model, so do NOT list it here.
+# But if you have a "results" folder from training, ignore that:
